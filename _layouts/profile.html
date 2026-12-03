@@ -34,6 +34,7 @@
   {% if page.home %}
     <h1 class="post-title"><strong>Pranav</strong> Singh Chib</h1>
     <div class="clearfix intro">
+      <img class="profile" src="{{ '/images/' | append: site.author.avatar | relative_url }}" alt="{{ site.author.name }}">
       {{ content }}
     </div>
     {% include home-sections.html %}

@@ -1,7 +1,7 @@
 # Newest first. Optional fields: authors, abstract, url, arxiv, code, scholar, preview (file name in /images/).
 # Set "selected: true" to show a paper on the home page.
 - title: "Achieving Subcategorical Erasure in Text-to-Image Models"
-  preview: "papers/subcategorical-erasure.png"
+  preview: "papers/eccv-poster.jpg"
   authors: "Pranav Singh Chib, Pravendra Singh"
   abbr: "ECCV"
   venue: "European Conference on Computer Vision (ECCV)"
@@ -49,6 +49,7 @@
   scholar: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tcAkrCUAAAAJ&citation_for_view=tcAkrCUAAAAJ:WF5omc3nYNoC"
 
 - title: "Multi-scale Hypergraphs for Trajectory Imputation and Prediction in Real-World Scenarios"
+  preview: "papers/hypergraph.png"
   authors: "Pranav Singh Chib, Pravendra Singh"
   abbr: "ESWA"
   venue: "Expert Systems with Applications"

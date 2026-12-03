@@ -1,0 +1,120 @@
+# Newest first. Optional fields: authors, abstract, url, arxiv, code, scholar, preview (file name in /images/).
+# Set "selected: true" to show a paper on the home page.
+- title: "Achieving Subcategorical Erasure in Text-to-Image Models"
+  authors: "Pranav Singh Chib, Pravendra Singh"
+  abbr: "ECCV"
+  venue: "European Conference on Computer Vision (ECCV)"
+  year: 2026
+  scholar: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tcAkrCUAAAAJ&citation_for_view=tcAkrCUAAAAJ:Se3iqnhoufwC"
+  selected: true
+
+- title: "Dual-View Diffusion for Pedestrian Trajectory Imputation"
+  authors: "Pranav Singh Chib, Pravendra Singh"
+  abbr: "Neural Netw."
+  venue: "Neural Networks"
+  year: 2026
+  scholar: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tcAkrCUAAAAJ&citation_for_view=tcAkrCUAAAAJ:LkGwnXOMwfcC"
+  selected: true
+
+- title: "Leveraging Language Prior for Infrared Small Target Detection"
+  authors: "Pranav Singh Chib, Pravendra Singh"
+  abbr: "Neurocomputing"
+  venue: "Neurocomputing"
+  year: 2026
+  scholar: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tcAkrCUAAAAJ&citation_for_view=tcAkrCUAAAAJ:ufrVoPGSRksC"
+  selected: true
+
+- title: "Semantic Fidelity Challenges in Diffusion-Based Text-to-Image Models: A Survey"
+  authors: "S Pandey, PS Chib, P Singh"
+  abbr: "Inf. Fusion"
+  venue: "Information Fusion"
+  year: 2026
+  scholar: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tcAkrCUAAAAJ&citation_for_view=tcAkrCUAAAAJ:_FxGoFyzp5QC"
+
+- title: "LG-Traj: LLM Guided Pedestrian Trajectory Prediction"
+  authors: "Pranav Singh Chib, Pravendra Singh"
+  abbr: "ICCVW"
+  venue: "IEEE/CVF International Conference on Computer Vision Workshops (ICCVW)"
+  year: 2025
+  scholar: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tcAkrCUAAAAJ&citation_for_view=tcAkrCUAAAAJ:qjMakFHDy7sC"
+
+- title: "AutoConcept: Unsupervised Extraction of Constituent Concepts from Single Image"
+  authors: "Pranav Singh Chib, Kirtankumar Vijaykumar Patel, Mudit Gupta, Pise Ashutosh Kalidas, Pravendra Singh"
+  abbr: "ICCVW"
+  venue: "IEEE/CVF International Conference on Computer Vision Workshops (ICCVW)"
+  year: 2025
+  scholar: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tcAkrCUAAAAJ&citation_for_view=tcAkrCUAAAAJ:WF5omc3nYNoC"
+
+- title: "Multi-scale Hypergraphs for Trajectory Imputation and Prediction in Real-World Scenarios"
+  authors: "Pranav Singh Chib, Pravendra Singh"
+  abbr: "ESWA"
+  venue: "Expert Systems with Applications"
+  year: 2025
+  scholar: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tcAkrCUAAAAJ&citation_for_view=tcAkrCUAAAAJ:eQOLeE2rZwMC"
+  selected: true
+
+- title: "CCF: Cross Correcting Framework for Pedestrian Trajectory Prediction in Multi-Agent Traffic Scenarios"
+  authors: "Pranav Singh Chib, Pravendra Singh"
+  abbr: "Inf. Fusion"
+  venue: "Information Fusion"
+  year: 2025
+  scholar: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tcAkrCUAAAAJ&citation_for_view=tcAkrCUAAAAJ:YsMSGLbcyi4C"
+  arxiv: "https://arxiv.org/abs/2406.00749"
+
+- title: "Pedestrian Trajectory Prediction with Missing Data: Datasets, Imputation, and Benchmarking"
+  authors: "Pranav Singh Chib, Pravendra Singh"
+  abbr: "NeurIPS"
+  venue: "Advances in Neural Information Processing Systems (NeurIPS)"
+  year: 2024
+  scholar: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tcAkrCUAAAAJ&citation_for_view=tcAkrCUAAAAJ:Tyk-4Ss8FVUC"
+  selected: true
+
+- title: "Enhancing Trajectory Prediction through Self-Supervised Waypoint Distortion Prediction"
+  authors: "Pranav Singh Chib, Pravendra Singh"
+  abbr: "ICML"
+  venue: "International Conference on Machine Learning (ICML)"
+  year: 2024
+  scholar: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tcAkrCUAAAAJ&citation_for_view=tcAkrCUAAAAJ:IjCSPb-OGe4C"
+  arxiv: "https://arxiv.org/abs/2312.09466"
+  selected: true
+
+- title: "MS-TIP: Imputation Aware Pedestrian Trajectory Prediction"
+  authors: "Pranav Singh Chib, Achintya Nath, Paritosh Kabra, Ishu Gupta, Pravendra Singh"
+  abbr: "ICML"
+  venue: "International Conference on Machine Learning (ICML)"
+  year: 2024
+  scholar: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tcAkrCUAAAAJ&citation_for_view=tcAkrCUAAAAJ:zYLM7Y9cAGgC"
+
+- title: "Improving Trajectory Prediction in Dynamic Multi-Agent Environment by Dropping Waypoints"
+  authors: "Pranav Singh Chib, Pravendra Singh"
+  abbr: "KBS"
+  venue: "Knowledge-Based Systems"
+  year: 2024
+  scholar: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tcAkrCUAAAAJ&citation_for_view=tcAkrCUAAAAJ:9yKSN-GCB0IC"
+  abstract: "Trajectory prediction methods often operate under the assumption that observed trajectory waypoint sequences are complete, disregarding real-world scenarios where missing values may occur, which can influence their performance. Moreover, these models frequently exhibit a bias towards particular waypoint sequences when making predictions. Our TWD is capable of effectively addressing these issues."
+  arxiv: "https://arxiv.org/abs/2309.17338"
+
+- title: "STNet: Small Target Detection Network for IR Imagery"
+  authors: "N Kumar, PS Chib, P Singh"
+  abbr: "ICPR"
+  venue: "International Conference on Pattern Recognition (ICPR)"
+  year: 2024
+  scholar: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tcAkrCUAAAAJ&citation_for_view=tcAkrCUAAAAJ:Y0pCki6q_DkC"
+
+- title: "Recent Advancements in End-to-End Autonomous Driving using Deep Learning: A Survey"
+  authors: "Pranav Singh Chib, Pravendra Singh"
+  abbr: "T-IV"
+  venue: "IEEE Transactions on Intelligent Vehicles"
+  year: 2023
+  scholar: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tcAkrCUAAAAJ&citation_for_view=tcAkrCUAAAAJ:u-x6o8ySG0sC"
+  url: "https://ieeexplore.ieee.org/document/10258330"
+  code: "https://github.com/Pranav-chib/End-to-End-Autonomous-Driving"
+  abstract: "End-to-end autonomous driving is a promising paradigm as it circumvents the drawbacks associated with modular systems, such as their overwhelming complexity and propensity for error propagation. Autonomous driving transcends conventional traffic patterns by proactively recognizing critical events in advance, ensuring passengers' safety and providing them with comfortable transportation, particularly in highly stochastic and variable traffic settings."
+
+- title: "A Computational Study on Calibrated VGG19 for Multimodal Learning and Representation in Surveillance"
+  authors: "PS Chib, M Khari, KC Santosh"
+  abbr: "RTIP2R"
+  venue: "International Conference on Recent Trends in Image Processing and Pattern Recognition"
+  year: 2022
+  scholar: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tcAkrCUAAAAJ&citation_for_view=tcAkrCUAAAAJ:u5HHmVD_uO8C"
+

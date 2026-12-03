@@ -1,0 +1,53 @@
+<h2>news</h2>
+<div class="news">
+  <table>
+    {% for item in site.data.news %}
+    <tr><th scope="row">{{ item.date }}</th><td>{{ item.text }}</td></tr>
+    {% endfor %}
+  </table>
+</div>
+
+<h2><a href="{{ '/publications/' | relative_url }}">selected publications</a></h2>
+<p class="small">Please see my <a href="{{ site.author.googlescholar }}">Google Scholar page</a> for the full publication list.</p>
+{% include paper-list.html selected=true %}
+
+<h2>experience</h2>
+<div class="news plain">
+  <table>
+    <tr><th scope="row">2026-01 – 2026-07</th><td><strong>Research Intern</strong>, Samsung Research Institute, Bangalore<br>On-Device Language Vision Model (LVM) team, Samsung Neural Acceleration Platform (SNAP)
+      <ul>
+        <li>Optimized Multimodal Diffusion Transformer (MMDiT) models for efficient on-device deployment.</li>
+        <li>Developed cache-based acceleration for MMDiT models to reduce inference latency and computational overhead.</li>
+        <li>Worked on image editing pipelines for Samsung's on-device AI platform.</li>
+      </ul></td></tr>
+    <tr><th scope="row">2022 – present</th><td><strong>Doctoral Researcher</strong>, Indian Institute of Technology Roorkee<br>Generative AI, machine unlearning, diffusion models and pedestrian trajectory modeling.</td></tr>
+  </table>
+</div>
+
+<h2>education</h2>
+<div class="news plain">
+  <table>
+    <tr><th scope="row">2022 – present</th><td><strong>Ph.D. in Computer Science and Engineering</strong>, IIT Roorkee<br>Advisor: Prof. Pravendra Singh<br>Dissertation: <em>Developing Efficient Models for Autonomous Systems</em></td></tr>
+    <tr><th scope="row">2022</th><td><strong>M.Tech. in Computer Science and Technology</strong>, Jawaharlal Nehru University, New Delhi<br>Advisor: Prof. Manju Khari<br>Thesis: <em>Multimodality Representation Learning for Surveillance Systems</em></td></tr>
+  </table>
+</div>
+
+<h2>talks and service</h2>
+<div class="news plain">
+  <table>
+    <tr><th scope="row">Invited talk</th><td>ACM ARCS 2025</td></tr>
+    <tr><th scope="row">Conference reviewer</th><td>ICCV, ICLR, NeurIPS, ICML</td></tr>
+    <tr><th scope="row">Journal reviewer</th><td>IEEE Transactions on Intelligent Vehicles, IEEE Transactions on Intelligent Transportation Systems, IEEE Transactions on Emerging Topics in Computing, IEEE Transactions on Vehicular Technology, Knowledge-Based Systems</td></tr>
+  </table>
+</div>
+
+<div class="social">
+  <div class="contact-icons">
+    <a href="{{ site.author.googlescholar }}" title="Google Scholar" aria-label="Google Scholar"><i class="ai ai-google-scholar"></i></a>
+    <a href="{{ site.author.orcid }}" title="ORCID" aria-label="ORCID"><i class="ai ai-orcid"></i></a>
+    <a href="https://github.com/{{ site.author.github }}" title="GitHub" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+    <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}/" title="LinkedIn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+    <a href="https://twitter.com/{{ site.author.twitter }}" title="X" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+  </div>
+  <p class="contact-note">Feel free to reach out!</p>
+</div>

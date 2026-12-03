@@ -1,0 +1,23 @@
+<ol class="publications">
+  {% for paper in site.data.papers %}
+  {% if include.selected and paper.selected != true %}{% continue %}{% endif %}
+  <li>
+    <div class="abbr">
+      <span class="badge">{{ paper.abbr }}</span>
+      {% if paper.preview %}<img src="{{ '/images/' | append: paper.preview | relative_url }}" alt="">{% endif %}
+    </div>
+    <div class="entry">
+      <div class="title">{{ paper.title }}</div>
+      {% if paper.authors %}<div class="author">{{ paper.authors | replace: site.author.name, '<em>Pranav Singh Chib</em>' | replace: 'PS Chib', '<em>PS Chib</em>' }}</div>{% endif %}
+      <div class="periodical"><em>{{ paper.venue }}</em>, {{ paper.year }}</div>
+      <div class="links">
+        {% if paper.url %}<a class="btn" href="{{ paper.url }}">Paper</a>{% endif %}
+        {% if paper.arxiv %}<a class="btn" href="{{ paper.arxiv }}">arXiv</a>{% endif %}
+        {% if paper.scholar %}<a class="btn" href="{{ paper.scholar }}">Scholar</a>{% endif %}
+        {% if paper.code %}<a class="btn" href="{{ paper.code }}">Code</a>{% endif %}
+        {% if paper.abstract %}<details><summary class="btn">Abs</summary><p>{{ paper.abstract }}</p></details>{% endif %}
+      </div>
+    </div>
+  </li>
+  {% endfor %}
+</ol>

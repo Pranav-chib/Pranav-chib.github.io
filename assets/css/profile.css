@@ -1,7 +1,7 @@
-:root{--bg:#fff;--text:#000;--light:#828282;--theme:rgba(141,1,8,.91);--divider:rgba(0,0,0,.1);--footer-bg:#1c1c1d;--footer-text:#e8e8e8}
-html[data-theme=dark]{--bg:#1c1c1d;--text:#e8e8e8;--theme:#2698ba;--divider:#424246;--footer-bg:#e8e8e8;--footer-text:#1c1c1d}
+:root{--bg:#fff;--text:#000;--light:#828282;--theme:rgba(141,1,8,.91);--divider:rgba(0,0,0,.1)}
+html[data-theme=dark]{--bg:#1c1c1d;--text:#e8e8e8;--theme:#2698ba;--divider:#424246}
 *{box-sizing:border-box}
-body{margin:0;padding:56px 0 70px;background:var(--bg);color:var(--text);font:300 1rem/1.5 Roboto,system-ui,sans-serif}
+body{margin:0;padding:56px 0 30px;background:var(--bg);color:var(--text);font:300 1rem/1.5 Roboto,system-ui,sans-serif}
 a{color:var(--theme);text-decoration:none}
 a:hover{text-decoration:underline}
 strong{font-weight:700}
@@ -48,8 +48,6 @@ details p{margin:8px 0 0;padding:10px;border:1px dashed var(--text);font-size:.8
 .contact-icons a{color:var(--text)}
 .contact-icons a:hover{color:var(--theme);text-decoration:none}
 .contact-note{font-size:.8rem}
-footer{position:fixed;inset:auto 0 0;background:var(--footer-bg);color:var(--footer-text);font-size:.75rem;padding:9px 0}
-footer a{color:inherit;text-decoration:underline}
 @media(max-width:600px){
   .profile{float:none;display:block;width:100%;margin:0 0 1.5rem}
   .post-title{font-size:2rem}

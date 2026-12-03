@@ -1,6 +1,7 @@
 # Newest first. Optional fields: authors, abstract, url, arxiv, code, scholar, preview (file name in /images/).
 # Set "selected: true" to show a paper on the home page.
 - title: "Achieving Subcategorical Erasure in Text-to-Image Models"
+  preview: "papers/subcategorical-erasure.png"
   authors: "Pranav Singh Chib, Pravendra Singh"
   abbr: "ECCV"
   venue: "European Conference on Computer Vision (ECCV)"
@@ -9,6 +10,7 @@
   selected: true
 
 - title: "Dual-View Diffusion for Pedestrian Trajectory Imputation"
+  preview: "papers/dual-view-diffusion.png"
   authors: "Pranav Singh Chib, Pravendra Singh"
   abbr: "Neural Netw."
   venue: "Neural Networks"
@@ -17,6 +19,7 @@
   selected: true
 
 - title: "Leveraging Language Prior for Infrared Small Target Detection"
+  preview: "papers/infrared-lgnet.png"
   authors: "Pranav Singh Chib, Pravendra Singh"
   abbr: "Neurocomputing"
   venue: "Neurocomputing"
@@ -62,6 +65,7 @@
   arxiv: "https://arxiv.org/abs/2406.00749"
 
 - title: "Pedestrian Trajectory Prediction with Missing Data: Datasets, Imputation, and Benchmarking"
+  preview: "papers/trajimpute.png"
   authors: "Pranav Singh Chib, Pravendra Singh"
   abbr: "NeurIPS"
   venue: "Advances in Neural Information Processing Systems (NeurIPS)"
@@ -70,6 +74,7 @@
   selected: true
 
 - title: "Enhancing Trajectory Prediction through Self-Supervised Waypoint Distortion Prediction"
+  preview: "papers/waypoint-distortion.png"
   authors: "Pranav Singh Chib, Pravendra Singh"
   abbr: "ICML"
   venue: "International Conference on Machine Learning (ICML)"

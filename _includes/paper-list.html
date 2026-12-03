@@ -4,7 +4,7 @@
   <li>
     <div class="abbr">
       <span class="badge">{{ paper.abbr }}</span>
-      {% if paper.preview %}<img src="{{ '/images/' | append: paper.preview | relative_url }}" alt="">{% endif %}
+      {% if paper.preview %}<a href="{{ '/images/' | append: paper.preview | relative_url }}"><img src="{{ '/images/' | append: paper.preview | relative_url }}" alt="Figure from {{ paper.title | escape }}" loading="lazy"></a>{% endif %}
     </div>
     <div class="entry">
       <div class="title">{{ paper.title }}</div>
